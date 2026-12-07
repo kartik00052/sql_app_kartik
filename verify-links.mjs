@@ -32,6 +32,17 @@ if (ovStart >= 0 && ovEnd > ovStart) {
 }
 const slug = (t) => ov[t] || t.toLowerCase().replace(/[\u2019']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const DIFFS = ["Easy", "Medium", "Hard"];
+const FETCH_TIMEOUT_MS = 30000;
+
+async function fetchWithTimeout(url, options = {}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+  try {
+    return await fetch(url, { ...options, signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 async function fetchAll() {
   const headers = {
@@ -40,7 +51,7 @@ async function fetchAll() {
     referer: "https://leetcode.com/problemset/",
   };
   try {
-    const r = await fetch("https://leetcode.com/api/problems/all/", { headers });
+    const r = await fetchWithTimeout("https://leetcode.com/api/problems/all/", { headers });
     if (r.ok) {
       const j = await r.json();
       const stat = new Map();
@@ -63,7 +74,7 @@ async function fetchAll() {
   const stat = new Map();
   let skip = 0, total = Infinity;
   while (skip < total) {
-    const r = await fetch("https://leetcode.com/graphql", {
+    const r = await fetchWithTimeout("https://leetcode.com/graphql", {
       method: "POST",
       headers,
       body: JSON.stringify({ query, variables: { categorySlug: "all-code-essentials", limit: 100, skip, filters: {} } }),
@@ -160,7 +171,7 @@ if (checkLinks) {
       let status = 0;
       for (const method of ["HEAD", "GET"]) {
         try {
-          const r = await fetch(url, { method, redirect: "follow", headers: { "user-agent": "Mozilla/5.0" } });
+          const r = await fetchWithTimeout(url, { method, redirect: "follow", headers: { "user-agent": "Mozilla/5.0" } });
           status = r.status;
           if (status !== 405 && status !== 403) break;
         } catch {}
