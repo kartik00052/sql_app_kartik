@@ -2164,7 +2164,7 @@ function cardHTML(q,o){
   '<div class="qmain"><div class="qtitle">'+esc(q.title)+'</div><div class="qmeta">'+
   '<span class="tag '+DCLS[q.d]+'">'+DIFFS[q.d]+'</span>'+
   (hp?'<span class="tag" style="border-style:dashed">'+(q.cp?"Pattern hidden · checkpoint":"Pattern hidden")+'</span>':'<span class="pchip">'+esc(pat(q).l)+'</span>')+
-  '<span class="tag">'+esc(q.topic)+'</span><span class="tag mono">LC '+q.lc+'</span>'+
+  '<span class="tag">'+esc(q.topic)+'</span><span class="tag mono">LC '+esc(q.lc)+'</span>'+
   (q.custom?'<span class="tag" style="color:var(--acc);border-color:var(--acc-dim)">CUSTOM</span>':"")+
   (q.src?'<span class="tag">'+esc(q.src)+'</span>':"")+
   (q.cp?'<span class="tag" style="color:var(--acc);border-color:var(--acc-dim)">CHECKPOINT</span>':"")+
