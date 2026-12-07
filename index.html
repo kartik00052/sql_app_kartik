@@ -2422,7 +2422,7 @@ function renderAdd(){
     '<label style="margin-left:auto;font-family:JetBrains Mono,monospace;font-size:10px;color:var(--faint)">Filter by pattern<select class="tin" style="width:auto;margin-left:6px" data-add="cfilter"><option value="all">All</option>'+Object.keys(PAT).filter(k=>items.some(i=>i.pat===k)).map(k=>'<option value="'+esc(k)+'"'+(ADDF.cfilter===k?" selected":"")+'>'+esc(PAT[k].l)+'</option>').join("")+'</select></label></div>';
   const shown=items.filter(it=>ADDF.cfilter==="all"||it.pat===ADDF.cfilter);
   if(!shown.length)h+='<div class="empty">No custom questions match.</div>';
-  else h+=shown.map(it=>'<div class="mrow" data-qid="'+it.id+'"><div class="mt"><div class="t">'+esc(it.title)+'</div><div class="m">'+DIFFS[it.d]+' · '+esc(PAT[it.pat].l)+' · '+esc(topicName(it.topicKey))+' · LC '+esc(it.lc||"—")+'</div></div>'+
+  else h+=shown.map(it=>'<div class="mrow" data-qid="'+it.id+'"><div class="mt"><div class="t">'+esc(it.title)+'</div><div class="m">'+DIFFS[it.d]+' · '+esc(PAT[it.pat]?PAT[it.pat].l:it.pat||"—")+' · '+esc(topicName(it.topicKey))+' · LC '+esc(it.lc||"—")+'</div></div>'+
     '<button class="btn sm" data-act="cedit">Edit</button><button class="btn sm dng" data-act="cdel">Delete</button></div>').join("");
   return h+'</div>';
 }
