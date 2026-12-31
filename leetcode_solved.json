@@ -1,0 +1,6572 @@
+﻿{
+  "summary": {
+    "total_solved": 340,
+    "by_difficulty": {
+      "Easy": 162,
+      "Medium": 158,
+      "Hard": 20
+    },
+    "by_topic": {
+      "Array": 177,
+      "String": 77,
+      "Hash Table": 59,
+      "Math": 59,
+      "Sorting": 51,
+      "Dynamic Programming": 49,
+      "Two Pointers": 47,
+      "Tree": 41,
+      "Binary Tree": 39,
+      "Greedy": 32,
+      "Depth-First Search": 28,
+      "Stack": 24,
+      "Binary Search": 24,
+      "Simulation": 23,
+      "Linked List": 21,
+      "Bit Manipulation": 21,
+      "Prefix Sum": 21,
+      "Matrix": 20,
+      "Heap (Priority Queue)": 19,
+      "Recursion": 18,
+      "Breadth-First Search": 18,
+      "Divide and Conquer": 16,
+      "Counting": 14,
+      "Binary Search Tree": 13,
+      "Sliding Window": 12,
+      "Backtracking": 10,
+      "Design": 9,
+      "Bracket Sequences": 7,
+      "Memoization": 6,
+      "Trie": 5,
+      "String Matching": 5,
+      "Quicksort": 4,
+      "Floyd's Cycle Finding Algorithm": 4,
+      "Quickselect": 4,
+      "Enumeration": 4,
+      "Monotonic Stack": 3,
+      "Union-Find": 3,
+      "Queue": 3,
+      "Segment Tree": 3,
+      "Z Algorithm": 2,
+      "Knuth–Morris–Pratt Algorithm": 2,
+      "Combinatorics": 2,
+      "Boyer–Moore Majority Vote Algorithm": 2,
+      "Pigeonhole Principle": 2,
+      "Data Stream": 2,
+      "Binary Indexed Tree": 2,
+      "Bucket Sort": 2,
+      "Minimax": 2,
+      "Game Theory": 2,
+      "Zero-Sum Game": 2,
+      "Counting Sort": 2,
+      "Hash Function": 2,
+      "Geometry": 2,
+      "Manacher": 1,
+      "Merge Sort": 1,
+      "Tournament Sort": 1,
+      "Boyer–Moore String-Search Algorithm": 1,
+      "Newton's Method": 1,
+      "Bubble Sort": 1,
+      "Brute-Force Search": 1,
+      "Binary Lifting": 1,
+      "Lowest Common Ancestor": 1,
+      "Sqrt Decomposition": 1,
+      "Brainteaser": 1,
+      "Randomized": 1,
+      "DP on Trees": 1,
+      "Rolling Hash": 1,
+      "Primality Test": 1,
+      "Ternary Search": 1,
+      "K-D Tree": 1,
+      "Fermat's Little Theorem": 1,
+      "Graph Theory": 1,
+      "Topological Sort": 1,
+      "Bitmask": 1,
+      "Number Theory": 1,
+      "Ordered Set": 1
+    }
+  },
+  "problems": [
+    {
+      "id": 1,
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 24562720,
+      "total_submitted": 42140566,
+      "ac_rate": 58.29,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "url": "https://leetcode.com/problems/two-sum/"
+    },
+    {
+      "id": 2,
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 7846185,
+      "total_submitted": 15731953,
+      "ac_rate": 49.87,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/add-two-numbers/"
+    },
+    {
+      "id": 3,
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 10769176,
+      "total_submitted": 26713272,
+      "ac_rate": 40.31,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    {
+      "id": 5,
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5299361,
+      "total_submitted": 13532548,
+      "ac_rate": 39.16,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
+      ],
+      "url": "https://leetcode.com/problems/longest-palindromic-substring/"
+    },
+    {
+      "id": 7,
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5575738,
+      "total_submitted": 16994140,
+      "ac_rate": 32.81,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/reverse-integer/"
+    },
+    {
+      "id": 9,
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 9225530,
+      "total_submitted": 15078167,
+      "ac_rate": 61.18,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/palindrome-number/"
+    },
+    {
+      "id": 10,
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1564781,
+      "total_submitted": 4832595,
+      "ac_rate": 32.38,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/regular-expression-matching/"
+    },
+    {
+      "id": 13,
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6492522,
+      "total_submitted": 9621165,
+      "ac_rate": 67.48,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "Math",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/roman-to-integer/"
+    },
+    {
+      "id": 14,
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6512104,
+      "total_submitted": 13344515,
+      "ac_rate": 48.8,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "url": "https://leetcode.com/problems/longest-common-prefix/"
+    },
+    {
+      "id": 15,
+      "title": "3Sum",
+      "slug": "3sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6826173,
+      "total_submitted": 16914745,
+      "ac_rate": 40.36,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/3sum/"
+    },
+    {
+      "id": 16,
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2030224,
+      "total_submitted": 4225040,
+      "ac_rate": 48.05,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/3sum-closest/"
+    },
+    {
+      "id": 17,
+      "title": "Letter Combinations of a Phone Number",
+      "slug": "letter-combinations-of-a-phone-number",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3330066,
+      "total_submitted": 4946043,
+      "ac_rate": 67.33,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Backtracking"
+      ],
+      "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+    },
+    {
+      "id": 19,
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4701036,
+      "total_submitted": 8827701,
+      "ac_rate": 53.25,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+    },
+    {
+      "id": 20,
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 8643703,
+      "total_submitted": 18956078,
+      "ac_rate": 45.6,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/valid-parentheses/"
+    },
+    {
+      "id": 21,
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6912881,
+      "total_submitted": 9986454,
+      "ac_rate": 69.22,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+    },
+    {
+      "id": 22,
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3337770,
+      "total_submitted": 4178960,
+      "ac_rate": 79.87,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming",
+        "Backtracking",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/generate-parentheses/"
+    },
+    {
+      "id": 23,
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3318086,
+      "total_submitted": 5425261,
+      "ac_rate": 61.16,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Divide and Conquer",
+        "Heap (Priority Queue)",
+        "Merge Sort",
+        "Tournament Sort"
+      ],
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/"
+    },
+    {
+      "id": 24,
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2140924,
+      "total_submitted": 3028964,
+      "ac_rate": 70.68,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/swap-nodes-in-pairs/"
+    },
+    {
+      "id": 26,
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 8907859,
+      "total_submitted": 13860714,
+      "ac_rate": 64.27,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+    },
+    {
+      "id": 27,
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5891002,
+      "total_submitted": 9354455,
+      "ac_rate": 62.98,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/remove-element/"
+    },
+    {
+      "id": 28,
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4529894,
+      "total_submitted": 9490033,
+      "ac_rate": 47.73,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/"
+    },
+    {
+      "id": 29,
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1322161,
+      "total_submitted": 6411660,
+      "ac_rate": 20.62,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/divide-two-integers/"
+    },
+    {
+      "id": 32,
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1343073,
+      "total_submitted": 3215648,
+      "ac_rate": 41.77,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/longest-valid-parentheses/"
+    },
+    {
+      "id": 33,
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5147936,
+      "total_submitted": 11195367,
+      "ac_rate": 45.98,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+    },
+    {
+      "id": 34,
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3750192,
+      "total_submitted": 7497464,
+      "ac_rate": 50.02,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+    },
+    {
+      "id": 35,
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5398788,
+      "total_submitted": 10219852,
+      "ac_rate": 52.83,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/search-insert-position/"
+    },
+    {
+      "id": 42,
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4061175,
+      "total_submitted": 5911910,
+      "ac_rate": 68.69,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Dynamic Programming",
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "url": "https://leetcode.com/problems/trapping-rain-water/"
+    },
+    {
+      "id": 45,
+      "title": "Jump Game II",
+      "slug": "jump-game-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2423261,
+      "total_submitted": 5517085,
+      "ac_rate": 43.92,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/jump-game-ii/"
+    },
+    {
+      "id": 46,
+      "title": "Permutations",
+      "slug": "permutations",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3405585,
+      "total_submitted": 4124481,
+      "ac_rate": 82.57,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Backtracking"
+      ],
+      "url": "https://leetcode.com/problems/permutations/"
+    },
+    {
+      "id": 48,
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3266351,
+      "total_submitted": 4031431,
+      "ac_rate": 81.02,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/rotate-image/"
+    },
+    {
+      "id": 50,
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3022752,
+      "total_submitted": 7765346,
+      "ac_rate": 38.93,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/powx-n/"
+    },
+    {
+      "id": 53,
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6873361,
+      "total_submitted": 12683767,
+      "ac_rate": 54.19,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/maximum-subarray/"
+    },
+    {
+      "id": 55,
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3576572,
+      "total_submitted": 8534925,
+      "ac_rate": 41.91,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/jump-game/"
+    },
+    {
+      "id": 56,
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4536265,
+      "total_submitted": 8506034,
+      "ac_rate": 53.33,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "url": "https://leetcode.com/problems/merge-intervals/"
+    },
+    {
+      "id": 57,
+      "title": "Insert Interval",
+      "slug": "insert-interval",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2015417,
+      "total_submitted": 4335943,
+      "ac_rate": 46.48,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/insert-interval/"
+    },
+    {
+      "id": 58,
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3847849,
+      "total_submitted": 6388620,
+      "ac_rate": 60.23,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/length-of-last-word/"
+    },
+    {
+      "id": 61,
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1928629,
+      "total_submitted": 4409117,
+      "ac_rate": 43.74,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/rotate-list/"
+    },
+    {
+      "id": 62,
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3169624,
+      "total_submitted": 4692625,
+      "ac_rate": 67.54,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics"
+      ],
+      "url": "https://leetcode.com/problems/unique-paths/"
+    },
+    {
+      "id": 63,
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1680828,
+      "total_submitted": 3695958,
+      "ac_rate": 45.48,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/unique-paths-ii/"
+    },
+    {
+      "id": 64,
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2076965,
+      "total_submitted": 2999959,
+      "ac_rate": 69.23,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/minimum-path-sum/"
+    },
+    {
+      "id": 66,
+      "title": "Plus One",
+      "slug": "plus-one",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4147492,
+      "total_submitted": 8124452,
+      "ac_rate": 51.05,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/plus-one/"
+    },
+    {
+      "id": 67,
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2562991,
+      "total_submitted": 4343509,
+      "ac_rate": 59.01,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "String",
+        "Bit Manipulation",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/add-binary/"
+    },
+    {
+      "id": 69,
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3608620,
+      "total_submitted": 8489127,
+      "ac_rate": 42.51,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Math",
+        "Binary Search",
+        "Newton's Method"
+      ],
+      "url": "https://leetcode.com/problems/sqrtx/"
+    },
+    {
+      "id": 70,
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5750974,
+      "total_submitted": 10541709,
+      "ac_rate": 54.55,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "url": "https://leetcode.com/problems/climbing-stairs/"
+    },
+    {
+      "id": 75,
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4318398,
+      "total_submitted": 6135298,
+      "ac_rate": 70.39,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "url": "https://leetcode.com/problems/sort-colors/"
+    },
+    {
+      "id": 78,
+      "title": "Subsets",
+      "slug": "subsets",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3404157,
+      "total_submitted": 4096709,
+      "ac_rate": 83.09,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Backtracking",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/subsets/"
+    },
+    {
+      "id": 79,
+      "title": "Word Search",
+      "slug": "word-search",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2752740,
+      "total_submitted": 5665723,
+      "ac_rate": 48.59,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String",
+        "Backtracking",
+        "Depth-First Search",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/word-search/"
+    },
+    {
+      "id": 83,
+      "title": "Remove Duplicates from Sorted List",
+      "slug": "remove-duplicates-from-sorted-list",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2678617,
+      "total_submitted": 4618050,
+      "ac_rate": 58.0,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List"
+      ],
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/"
+    },
+    {
+      "id": 88,
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6382527,
+      "total_submitted": 11360867,
+      "ac_rate": 56.18,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/merge-sorted-array/"
+    },
+    {
+      "id": 90,
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1696620,
+      "total_submitted": 2720984,
+      "ac_rate": 62.35,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Backtracking",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/subsets-ii/"
+    },
+    {
+      "id": 91,
+      "title": "Decode Ways",
+      "slug": "decode-ways",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1805875,
+      "total_submitted": 4625750,
+      "ac_rate": 39.04,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/decode-ways/"
+    },
+    {
+      "id": 92,
+      "title": "Reverse Linked List II",
+      "slug": "reverse-linked-list-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1481548,
+      "total_submitted": 2795879,
+      "ac_rate": 52.99,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List"
+      ],
+      "url": "https://leetcode.com/problems/reverse-linked-list-ii/"
+    },
+    {
+      "id": 94,
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4115340,
+      "total_submitted": 5086197,
+      "ac_rate": 80.91,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+    },
+    {
+      "id": 95,
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 635724,
+      "total_submitted": 994219,
+      "ac_rate": 63.94,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Dynamic Programming",
+        "Backtracking",
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/unique-binary-search-trees-ii/"
+    },
+    {
+      "id": 97,
+      "title": "Interleaving String",
+      "slug": "interleaving-string",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 877238,
+      "total_submitted": 1934375,
+      "ac_rate": 45.35,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/interleaving-string/"
+    },
+    {
+      "id": 98,
+      "title": "Validate Binary Search Tree",
+      "slug": "validate-binary-search-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3680116,
+      "total_submitted": 10016574,
+      "ac_rate": 36.74,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/validate-binary-search-tree/"
+    },
+    {
+      "id": 100,
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3848393,
+      "total_submitted": 5623020,
+      "ac_rate": 68.44,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/same-tree/"
+    },
+    {
+      "id": 101,
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3167792,
+      "total_submitted": 5070931,
+      "ac_rate": 62.47,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/symmetric-tree/"
+    },
+    {
+      "id": 102,
+      "title": "Binary Tree Level Order Traversal",
+      "slug": "binary-tree-level-order-traversal",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3829553,
+      "total_submitted": 5181032,
+      "ac_rate": 73.91,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+    },
+    {
+      "id": 103,
+      "title": "Binary Tree Zigzag Level Order Traversal",
+      "slug": "binary-tree-zigzag-level-order-traversal",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1979455,
+      "total_submitted": 3050045,
+      "ac_rate": 64.9,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+    },
+    {
+      "id": 104,
+      "title": "Maximum Depth of Binary Tree",
+      "slug": "maximum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5312195,
+      "total_submitted": 6734634,
+      "ac_rate": 78.88,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+    },
+    {
+      "id": 105,
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2072146,
+      "total_submitted": 2961858,
+      "ac_rate": 69.96,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+    },
+    {
+      "id": 107,
+      "title": "Binary Tree Level Order Traversal II",
+      "slug": "binary-tree-level-order-traversal-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 908457,
+      "total_submitted": 1305282,
+      "ac_rate": 69.6,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal-ii/"
+    },
+    {
+      "id": 108,
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1899677,
+      "total_submitted": 2484515,
+      "ac_rate": 76.46,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Divide and Conquer",
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/"
+    },
+    {
+      "id": 109,
+      "title": "Convert Sorted List to Binary Search Tree",
+      "slug": "convert-sorted-list-to-binary-search-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 748807,
+      "total_submitted": 1102983,
+      "ac_rate": 67.89,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Divide and Conquer",
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/"
+    },
+    {
+      "id": 110,
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2775381,
+      "total_submitted": 4650164,
+      "ac_rate": 59.68,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/balanced-binary-tree/"
+    },
+    {
+      "id": 111,
+      "title": "Minimum Depth of Binary Tree",
+      "slug": "minimum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1840044,
+      "total_submitted": 3387026,
+      "ac_rate": 54.33,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/"
+    },
+    {
+      "id": 112,
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2370700,
+      "total_submitted": 4218213,
+      "ac_rate": 56.2,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/path-sum/"
+    },
+    {
+      "id": 113,
+      "title": "Path Sum II",
+      "slug": "path-sum-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1291365,
+      "total_submitted": 2037597,
+      "ac_rate": 63.38,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Backtracking",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/path-sum-ii/"
+    },
+    {
+      "id": 115,
+      "title": "Distinct Subsequences",
+      "slug": "distinct-subsequences",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 898351,
+      "total_submitted": 1643335,
+      "ac_rate": 54.67,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/distinct-subsequences/"
+    },
+    {
+      "id": 118,
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2947653,
+      "total_submitted": 3702303,
+      "ac_rate": 79.62,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/pascals-triangle/"
+    },
+    {
+      "id": 119,
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1360814,
+      "total_submitted": 1988084,
+      "ac_rate": 68.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/pascals-triangle-ii/"
+    },
+    {
+      "id": 121,
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 8972702,
+      "total_submitted": 15546228,
+      "ac_rate": 57.72,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+    },
+    {
+      "id": 125,
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6295926,
+      "total_submitted": 11467647,
+      "ac_rate": 54.9,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/valid-palindrome/"
+    },
+    {
+      "id": 128,
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3857240,
+      "total_submitted": 8151118,
+      "ac_rate": 47.32,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+    },
+    {
+      "id": 136,
+      "title": "Single Number",
+      "slug": "single-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5113264,
+      "total_submitted": 6503647,
+      "ac_rate": 78.62,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/single-number/"
+    },
+    {
+      "id": 139,
+      "title": "Word Break",
+      "slug": "word-break",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2577994,
+      "total_submitted": 5131603,
+      "ac_rate": 50.24,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Dynamic Programming",
+        "Trie",
+        "Memoization",
+        "Brute-Force Search"
+      ],
+      "url": "https://leetcode.com/problems/word-break/"
+    },
+    {
+      "id": 141,
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5515900,
+      "total_submitted": 9941335,
+      "ac_rate": 55.48,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/linked-list-cycle/"
+    },
+    {
+      "id": 142,
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2293754,
+      "total_submitted": 3836023,
+      "ac_rate": 59.8,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/linked-list-cycle-ii/"
+    },
+    {
+      "id": 143,
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1706710,
+      "total_submitted": 2552718,
+      "ac_rate": 66.86,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/reorder-list/"
+    },
+    {
+      "id": 144,
+      "title": "Binary Tree Preorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2737447,
+      "total_submitted": 3549645,
+      "ac_rate": 77.12,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/"
+    },
+    {
+      "id": 145,
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2210680,
+      "total_submitted": 2782966,
+      "ac_rate": 79.44,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/"
+    },
+    {
+      "id": 152,
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2314991,
+      "total_submitted": 6180761,
+      "ac_rate": 37.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/maximum-product-subarray/"
+    },
+    {
+      "id": 153,
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3522414,
+      "total_submitted": 6329212,
+      "ac_rate": 55.65,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+    },
+    {
+      "id": 155,
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3086565,
+      "total_submitted": 5230800,
+      "ac_rate": 59.01,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Stack",
+        "Design"
+      ],
+      "url": "https://leetcode.com/problems/min-stack/"
+    },
+    {
+      "id": 160,
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2650151,
+      "total_submitted": 4067346,
+      "ac_rate": 65.16,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+    },
+    {
+      "id": 162,
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2721707,
+      "total_submitted": 5743977,
+      "ac_rate": 47.38,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/find-peak-element/"
+    },
+    {
+      "id": 167,
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3968153,
+      "total_submitted": 5988441,
+      "ac_rate": 66.26,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+    },
+    {
+      "id": 169,
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6270788,
+      "total_submitted": 9418277,
+      "ac_rate": 66.58,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/majority-element/"
+    },
+    {
+      "id": 172,
+      "title": "Factorial Trailing Zeroes",
+      "slug": "factorial-trailing-zeroes",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 753555,
+      "total_submitted": 1566800,
+      "ac_rate": 48.1,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/factorial-trailing-zeroes/"
+    },
+    {
+      "id": 179,
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 911130,
+      "total_submitted": 2057551,
+      "ac_rate": 44.28,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/largest-number/"
+    },
+    {
+      "id": 190,
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1491783,
+      "total_submitted": 2132967,
+      "ac_rate": 69.94,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Divide and Conquer",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/reverse-bits/"
+    },
+    {
+      "id": 198,
+      "title": "House Robber",
+      "slug": "house-robber",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4029980,
+      "total_submitted": 7483616,
+      "ac_rate": 53.85,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/house-robber/"
+    },
+    {
+      "id": 199,
+      "title": "Binary Tree Right Side View",
+      "slug": "binary-tree-right-side-view",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2496334,
+      "total_submitted": 3479236,
+      "ac_rate": 71.75,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/binary-tree-right-side-view/"
+    },
+    {
+      "id": 202,
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2549849,
+      "total_submitted": 4203963,
+      "ac_rate": 60.65,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "Math",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/happy-number/"
+    },
+    {
+      "id": 203,
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1776616,
+      "total_submitted": 3165916,
+      "ac_rate": 56.12,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/remove-linked-list-elements/"
+    },
+    {
+      "id": 205,
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2425173,
+      "total_submitted": 4902243,
+      "ac_rate": 49.47,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/isomorphic-strings/"
+    },
+    {
+      "id": 206,
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 6963043,
+      "total_submitted": 8563587,
+      "ac_rate": 81.31,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/reverse-linked-list/"
+    },
+    {
+      "id": 208,
+      "title": "Implement Trie (Prefix Tree)",
+      "slug": "implement-trie-prefix-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1682661,
+      "total_submitted": 2390777,
+      "ac_rate": 70.38,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Design",
+        "Trie"
+      ],
+      "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+    },
+    {
+      "id": 209,
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2247366,
+      "total_submitted": 4196278,
+      "ac_rate": 53.56,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+    },
+    {
+      "id": 213,
+      "title": "House Robber II",
+      "slug": "house-robber-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1446105,
+      "total_submitted": 3151093,
+      "ac_rate": 45.89,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/house-robber-ii/"
+    },
+    {
+      "id": 215,
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4007045,
+      "total_submitted": 5758708,
+      "ac_rate": 69.58,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Quickselect"
+      ],
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+    },
+    {
+      "id": 217,
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 7346212,
+      "total_submitted": 11315791,
+      "ac_rate": 64.92,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/contains-duplicate/"
+    },
+    {
+      "id": 219,
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2051018,
+      "total_submitted": 3924289,
+      "ac_rate": 52.26,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/contains-duplicate-ii/"
+    },
+    {
+      "id": 222,
+      "title": "Count Complete Tree Nodes",
+      "slug": "count-complete-tree-nodes",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1280491,
+      "total_submitted": 1786852,
+      "ac_rate": 71.66,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Binary Search",
+        "Bit Manipulation",
+        "Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/count-complete-tree-nodes/"
+    },
+    {
+      "id": 225,
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1335141,
+      "total_submitted": 1894342,
+      "ac_rate": 70.48,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Stack",
+        "Design",
+        "Queue"
+      ],
+      "url": "https://leetcode.com/problems/implement-stack-using-queues/"
+    },
+    {
+      "id": 226,
+      "title": "Invert Binary Tree",
+      "slug": "invert-binary-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3328322,
+      "total_submitted": 4124956,
+      "ac_rate": 80.69,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/invert-binary-tree/"
+    },
+    {
+      "id": 229,
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1472872,
+      "total_submitted": 2578195,
+      "ac_rate": 57.13,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/majority-element-ii/"
+    },
+    {
+      "id": 231,
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2528773,
+      "total_submitted": 4966348,
+      "ac_rate": 50.92,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/power-of-two/"
+    },
+    {
+      "id": 232,
+      "title": "Implement Queue using Stacks",
+      "slug": "implement-queue-using-stacks",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1706540,
+      "total_submitted": 2423411,
+      "ac_rate": 70.42,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Stack",
+        "Design",
+        "Queue"
+      ],
+      "url": "https://leetcode.com/problems/implement-queue-using-stacks/"
+    },
+    {
+      "id": 234,
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3222434,
+      "total_submitted": 5443150,
+      "ac_rate": 59.2,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/palindrome-linked-list/"
+    },
+    {
+      "id": 235,
+      "title": "Lowest Common Ancestor of a Binary Search Tree",
+      "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2509360,
+      "total_submitted": 3496428,
+      "ac_rate": 71.77,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree",
+        "Binary Lifting",
+        "Lowest Common Ancestor"
+      ],
+      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+    },
+    {
+      "id": 237,
+      "title": "Delete Node in a Linked List",
+      "slug": "delete-node-in-a-linked-list",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2217673,
+      "total_submitted": 2620411,
+      "ac_rate": 84.63,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List"
+      ],
+      "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/"
+    },
+    {
+      "id": 240,
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1540973,
+      "total_submitted": 2632991,
+      "ac_rate": 58.53,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/"
+    },
+    {
+      "id": 242,
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 7139722,
+      "total_submitted": 10356178,
+      "ac_rate": 68.94,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/valid-anagram/"
+    },
+    {
+      "id": 263,
+      "title": "Ugly Number",
+      "slug": "ugly-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 903399,
+      "total_submitted": 2020079,
+      "ac_rate": 44.72,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/ugly-number/"
+    },
+    {
+      "id": 264,
+      "title": "Ugly Number II",
+      "slug": "ugly-number-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 576069,
+      "total_submitted": 1152906,
+      "ac_rate": 49.97,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "Math",
+        "Dynamic Programming",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/ugly-number-ii/"
+    },
+    {
+      "id": 268,
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4408050,
+      "total_submitted": 6027968,
+      "ac_rate": 73.13,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/missing-number/"
+    },
+    {
+      "id": 283,
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 5940134,
+      "total_submitted": 9190243,
+      "ac_rate": 64.64,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/move-zeroes/"
+    },
+    {
+      "id": 287,
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2830052,
+      "total_submitted": 4343492,
+      "ac_rate": 65.16,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Bit Manipulation",
+        "Pigeonhole Principle",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/find-the-duplicate-number/"
+    },
+    {
+      "id": 295,
+      "title": "Find Median from Data Stream",
+      "slug": "find-median-from-data-stream",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1364375,
+      "total_submitted": 2465841,
+      "ac_rate": 55.33,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "Design",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Data Stream"
+      ],
+      "url": "https://leetcode.com/problems/find-median-from-data-stream/"
+    },
+    {
+      "id": 307,
+      "title": "Range Sum Query - Mutable",
+      "slug": "range-sum-query-mutable",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 383772,
+      "total_submitted": 867130,
+      "ac_rate": 44.26,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Divide and Conquer",
+        "Design",
+        "Binary Indexed Tree",
+        "Segment Tree",
+        "Sqrt Decomposition"
+      ],
+      "url": "https://leetcode.com/problems/range-sum-query-mutable/"
+    },
+    {
+      "id": 319,
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 425082,
+      "total_submitted": 716806,
+      "ac_rate": 59.3,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Brainteaser"
+      ],
+      "url": "https://leetcode.com/problems/bulb-switcher/"
+    },
+    {
+      "id": 324,
+      "title": "Wiggle Sort II",
+      "slug": "wiggle-sort-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 227798,
+      "total_submitted": 585204,
+      "ac_rate": 38.93,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Divide and Conquer",
+        "Greedy",
+        "Sorting",
+        "Quickselect"
+      ],
+      "url": "https://leetcode.com/problems/wiggle-sort-ii/"
+    },
+    {
+      "id": 326,
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1537270,
+      "total_submitted": 2979951,
+      "ac_rate": 51.59,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/power-of-three/"
+    },
+    {
+      "id": 342,
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1221007,
+      "total_submitted": 2298626,
+      "ac_rate": 53.12,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/power-of-four/"
+    },
+    {
+      "id": 344,
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4345091,
+      "total_submitted": 5322115,
+      "ac_rate": 81.64,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/reverse-string/"
+    },
+    {
+      "id": 345,
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1814029,
+      "total_submitted": 2880597,
+      "ac_rate": 62.97,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/reverse-vowels-of-a-string/"
+    },
+    {
+      "id": 347,
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4127535,
+      "total_submitted": 6079943,
+      "ac_rate": 67.89,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ],
+      "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+    },
+    {
+      "id": 373,
+      "title": "Find K Pairs with Smallest Sums",
+      "slug": "find-k-pairs-with-smallest-sums",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 516297,
+      "total_submitted": 1207335,
+      "ac_rate": 42.76,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/"
+    },
+    {
+      "id": 378,
+      "title": "Kth Smallest Element in a Sorted Matrix",
+      "slug": "kth-smallest-element-in-a-sorted-matrix",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 870659,
+      "total_submitted": 1332059,
+      "ac_rate": 65.36,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/"
+    },
+    {
+      "id": 383,
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2182938,
+      "total_submitted": 3270977,
+      "ac_rate": 66.74,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/ransom-note/"
+    },
+    {
+      "id": 384,
+      "title": "Shuffle an Array",
+      "slug": "shuffle-an-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 412598,
+      "total_submitted": 684493,
+      "ac_rate": 60.28,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Design",
+        "Randomized"
+      ],
+      "url": "https://leetcode.com/problems/shuffle-an-array/"
+    },
+    {
+      "id": 387,
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2699325,
+      "total_submitted": 4038589,
+      "ac_rate": 66.84,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/first-unique-character-in-a-string/"
+    },
+    {
+      "id": 390,
+      "title": "Elimination Game",
+      "slug": "elimination-game",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 122990,
+      "total_submitted": 263720,
+      "ac_rate": 46.64,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/elimination-game/"
+    },
+    {
+      "id": 392,
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2745010,
+      "total_submitted": 5529102,
+      "ac_rate": 49.65,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/is-subsequence/"
+    },
+    {
+      "id": 396,
+      "title": "Rotate Function",
+      "slug": "rotate-function",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 218232,
+      "total_submitted": 404148,
+      "ac_rate": 54.0,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/rotate-function/"
+    },
+    {
+      "id": 401,
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 307849,
+      "total_submitted": 461746,
+      "ac_rate": 66.67,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Backtracking",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/binary-watch/"
+    },
+    {
+      "id": 404,
+      "title": "Sum of Left Leaves",
+      "slug": "sum-of-left-leaves",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 858221,
+      "total_submitted": 1353270,
+      "ac_rate": 63.42,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/sum-of-left-leaves/"
+    },
+    {
+      "id": 409,
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1150206,
+      "total_submitted": 2037331,
+      "ac_rate": 56.46,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/longest-palindrome/"
+    },
+    {
+      "id": 435,
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1197310,
+      "total_submitted": 2059570,
+      "ac_rate": 58.13,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+    },
+    {
+      "id": 442,
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1134081,
+      "total_submitted": 1467136,
+      "ac_rate": 77.3,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/find-all-duplicates-in-an-array/"
+    },
+    {
+      "id": 443,
+      "title": "String Compression",
+      "slug": "string-compression",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1232402,
+      "total_submitted": 2012451,
+      "ac_rate": 61.24,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/string-compression/"
+    },
+    {
+      "id": 450,
+      "title": "Delete Node in a BST",
+      "slug": "delete-node-in-a-bst",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 990836,
+      "total_submitted": 1773412,
+      "ac_rate": 55.87,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/delete-node-in-a-bst/"
+    },
+    {
+      "id": 451,
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1254464,
+      "total_submitted": 1650290,
+      "ac_rate": 76.01,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/sort-characters-by-frequency/"
+    },
+    {
+      "id": 455,
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1149366,
+      "total_submitted": 2059639,
+      "ac_rate": 55.8,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy",
+        "Sorting",
+        "Quicksort"
+      ],
+      "url": "https://leetcode.com/problems/assign-cookies/"
+    },
+    {
+      "id": 459,
+      "title": "Repeated Substring Pattern",
+      "slug": "repeated-substring-pattern",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 673406,
+      "total_submitted": 1368854,
+      "ac_rate": 49.19,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm"
+      ],
+      "url": "https://leetcode.com/problems/repeated-substring-pattern/"
+    },
+    {
+      "id": 485,
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2721953,
+      "total_submitted": 4085554,
+      "ac_rate": 66.62,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/max-consecutive-ones/"
+    },
+    {
+      "id": 486,
+      "title": "Predict the Winner",
+      "slug": "predict-the-winner",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 435059,
+      "total_submitted": 723329,
+      "ac_rate": 60.15,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Minimax",
+        "Game Theory",
+        "Zero-Sum Game"
+      ],
+      "url": "https://leetcode.com/problems/predict-the-winner/"
+    },
+    {
+      "id": 506,
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 463970,
+      "total_submitted": 613759,
+      "ac_rate": 75.59,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/relative-ranks/"
+    },
+    {
+      "id": 509,
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3517856,
+      "total_submitted": 4697200,
+      "ac_rate": 74.89,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ],
+      "url": "https://leetcode.com/problems/fibonacci-number/"
+    },
+    {
+      "id": 515,
+      "title": "Find Largest Value in Each Tree Row",
+      "slug": "find-largest-value-in-each-tree-row",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 550788,
+      "total_submitted": 828408,
+      "ac_rate": 66.49,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/find-largest-value-in-each-tree-row/"
+    },
+    {
+      "id": 523,
+      "title": "Continuous Subarray Sum",
+      "slug": "continuous-subarray-sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 856680,
+      "total_submitted": 2688843,
+      "ac_rate": 31.86,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Prefix Sum",
+        "Pigeonhole Principle"
+      ],
+      "url": "https://leetcode.com/problems/continuous-subarray-sum/"
+    },
+    {
+      "id": 525,
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 785715,
+      "total_submitted": 1482519,
+      "ac_rate": 53.0,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/contiguous-array/"
+    },
+    {
+      "id": 541,
+      "title": "Reverse String II",
+      "slug": "reverse-string-ii",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 447057,
+      "total_submitted": 811709,
+      "ac_rate": 55.08,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/reverse-string-ii/"
+    },
+    {
+      "id": 543,
+      "title": "Diameter of Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2803290,
+      "total_submitted": 4209335,
+      "ac_rate": 66.6,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree",
+        "DP on Trees"
+      ],
+      "url": "https://leetcode.com/problems/diameter-of-binary-tree/"
+    },
+    {
+      "id": 560,
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2936526,
+      "total_submitted": 6042307,
+      "ac_rate": 48.6,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/"
+    },
+    {
+      "id": 561,
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 746374,
+      "total_submitted": 905643,
+      "ac_rate": 82.41,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Counting Sort"
+      ],
+      "url": "https://leetcode.com/problems/array-partition/"
+    },
+    {
+      "id": 567,
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1722538,
+      "total_submitted": 3431143,
+      "ac_rate": 50.2,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "Two Pointers",
+        "String",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/permutation-in-string/"
+    },
+    {
+      "id": 617,
+      "title": "Merge Two Binary Trees",
+      "slug": "merge-two-binary-trees",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 935226,
+      "total_submitted": 1179691,
+      "ac_rate": 79.28,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/merge-two-binary-trees/"
+    },
+    {
+      "id": 621,
+      "title": "Task Scheduler",
+      "slug": "task-scheduler",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1096536,
+      "total_submitted": 1707605,
+      "ac_rate": 64.21,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/task-scheduler/"
+    },
+    {
+      "id": 637,
+      "title": "Average of Levels in Binary Tree",
+      "slug": "average-of-levels-in-binary-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 809138,
+      "total_submitted": 1073561,
+      "ac_rate": 75.37,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/average-of-levels-in-binary-tree/"
+    },
+    {
+      "id": 643,
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1526492,
+      "total_submitted": 3062713,
+      "ac_rate": 49.84,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/"
+    },
+    {
+      "id": 657,
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 722312,
+      "total_submitted": 923116,
+      "ac_rate": 78.25,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/robot-return-to-origin/"
+    },
+    {
+      "id": 658,
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 892531,
+      "total_submitted": 1772084,
+      "ac_rate": 50.37,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Sliding Window",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/find-k-closest-elements/"
+    },
+    {
+      "id": 672,
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 94216,
+      "total_submitted": 145026,
+      "ac_rate": 64.96,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation",
+        "Depth-First Search",
+        "Breadth-First Search"
+      ],
+      "url": "https://leetcode.com/problems/bulb-switcher-ii/"
+    },
+    {
+      "id": 680,
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1262102,
+      "total_submitted": 2798559,
+      "ac_rate": 45.1,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/valid-palindrome-ii/"
+    },
+    {
+      "id": 682,
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 715214,
+      "total_submitted": 877438,
+      "ac_rate": 81.51,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/baseball-game/"
+    },
+    {
+      "id": 693,
+      "title": "Binary Number with Alternating Bits",
+      "slug": "binary-number-with-alternating-bits",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 322841,
+      "total_submitted": 460183,
+      "ac_rate": 70.15,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/binary-number-with-alternating-bits/"
+    },
+    {
+      "id": 696,
+      "title": "Count Binary Substrings",
+      "slug": "count-binary-substrings",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 395710,
+      "total_submitted": 559378,
+      "ac_rate": 70.74,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/count-binary-substrings/"
+    },
+    {
+      "id": 700,
+      "title": "Search in a Binary Search Tree",
+      "slug": "search-in-a-binary-search-tree",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1565882,
+      "total_submitted": 1877968,
+      "ac_rate": 83.38,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/"
+    },
+    {
+      "id": 701,
+      "title": "Insert into a Binary Search Tree",
+      "slug": "insert-into-a-binary-search-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 999627,
+      "total_submitted": 1355068,
+      "ac_rate": 73.77,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/"
+    },
+    {
+      "id": 703,
+      "title": "Kth Largest Element in a Stream",
+      "slug": "kth-largest-element-in-a-stream",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1110682,
+      "total_submitted": 1795201,
+      "ac_rate": 61.87,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Design",
+        "Binary Search Tree",
+        "Heap (Priority Queue)",
+        "Binary Tree",
+        "Data Stream"
+      ],
+      "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+    },
+    {
+      "id": 704,
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 4494533,
+      "total_submitted": 7307953,
+      "ac_rate": 61.5,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/binary-search/"
+    },
+    {
+      "id": 706,
+      "title": "Design HashMap",
+      "slug": "design-hashmap",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 827020,
+      "total_submitted": 1236347,
+      "ac_rate": 66.89,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Linked List",
+        "Design",
+        "Hash Function"
+      ],
+      "url": "https://leetcode.com/problems/design-hashmap/"
+    },
+    {
+      "id": 718,
+      "title": "Maximum Length of Repeated Subarray",
+      "slug": "maximum-length-of-repeated-subarray",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 387674,
+      "total_submitted": 749638,
+      "ac_rate": 51.71,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Sliding Window",
+        "Rolling Hash",
+        "Hash Function"
+      ],
+      "url": "https://leetcode.com/problems/maximum-length-of-repeated-subarray/"
+    },
+    {
+      "id": 724,
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1941995,
+      "total_submitted": 3011200,
+      "ac_rate": 64.49,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/find-pivot-index/"
+    },
+    {
+      "id": 735,
+      "title": "Asteroid Collision",
+      "slug": "asteroid-collision",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1195995,
+      "total_submitted": 2405095,
+      "ac_rate": 49.73,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/asteroid-collision/"
+    },
+    {
+      "id": 746,
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1949492,
+      "total_submitted": 2824116,
+      "ac_rate": 69.03,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+    },
+    {
+      "id": 762,
+      "title": "Prime Number of Set Bits in Binary Representation",
+      "slug": "prime-number-of-set-bits-in-binary-representation",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 277399,
+      "total_submitted": 350665,
+      "ac_rate": 79.11,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation",
+        "Primality Test"
+      ],
+      "url": "https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/"
+    },
+    {
+      "id": 771,
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1479066,
+      "total_submitted": 1648605,
+      "ac_rate": 89.72,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/jewels-and-stones/"
+    },
+    {
+      "id": 779,
+      "title": "K-th Symbol in Grammar",
+      "slug": "k-th-symbol-in-grammar",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 281589,
+      "total_submitted": 571233,
+      "ac_rate": 49.29,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "url": "https://leetcode.com/problems/k-th-symbol-in-grammar/"
+    },
+    {
+      "id": 788,
+      "title": "Rotated Digits",
+      "slug": "rotated-digits",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 232124,
+      "total_submitted": 361341,
+      "ac_rate": 64.24,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/rotated-digits/"
+    },
+    {
+      "id": 796,
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1062706,
+      "total_submitted": 1594697,
+      "ac_rate": 66.64,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "String Matching"
+      ],
+      "url": "https://leetcode.com/problems/rotate-string/"
+    },
+    {
+      "id": 835,
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 195795,
+      "total_submitted": 275568,
+      "ac_rate": 71.05,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/image-overlap/"
+    },
+    {
+      "id": 836,
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 314044,
+      "total_submitted": 585680,
+      "ac_rate": 53.62,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Geometry"
+      ],
+      "url": "https://leetcode.com/problems/rectangle-overlap/"
+    },
+    {
+      "id": 844,
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1162622,
+      "total_submitted": 2303989,
+      "ac_rate": 50.46,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String",
+        "Stack",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/backspace-string-compare/"
+    },
+    {
+      "id": 852,
+      "title": "Peak Index in a Mountain Array",
+      "slug": "peak-index-in-a-mountain-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1334675,
+      "total_submitted": 2003740,
+      "ac_rate": 66.61,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Ternary Search"
+      ],
+      "url": "https://leetcode.com/problems/peak-index-in-a-mountain-array/"
+    },
+    {
+      "id": 856,
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 354340,
+      "total_submitted": 537213,
+      "ac_rate": 65.96,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/score-of-parentheses/"
+    },
+    {
+      "id": 876,
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 3411698,
+      "total_submitted": 4128264,
+      "ac_rate": 82.64,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/"
+    },
+    {
+      "id": 877,
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 549849,
+      "total_submitted": 711379,
+      "ac_rate": 77.29,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Minimax",
+        "Game Theory",
+        "Zero-Sum Game"
+      ],
+      "url": "https://leetcode.com/problems/stone-game/"
+    },
+    {
+      "id": 894,
+      "title": "All Possible Full Binary Trees",
+      "slug": "all-possible-full-binary-trees",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 223457,
+      "total_submitted": 269921,
+      "ac_rate": 82.79,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Dynamic Programming",
+        "Tree",
+        "Recursion",
+        "Memoization",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/all-possible-full-binary-trees/"
+    },
+    {
+      "id": 930,
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 632424,
+      "total_submitted": 900070,
+      "ac_rate": 70.26,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/binary-subarrays-with-sum/"
+    },
+    {
+      "id": 938,
+      "title": "Range Sum of BST",
+      "slug": "range-sum-of-bst",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1401514,
+      "total_submitted": 1598777,
+      "ac_rate": 87.66,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/range-sum-of-bst/"
+    },
+    {
+      "id": 940,
+      "title": "Distinct Subsequences II",
+      "slug": "distinct-subsequences-ii",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 142070,
+      "total_submitted": 250496,
+      "ac_rate": 56.72,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "String",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/distinct-subsequences-ii/"
+    },
+    {
+      "id": 946,
+      "title": "Validate Stack Sequences",
+      "slug": "validate-stack-sequences",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 400373,
+      "total_submitted": 563931,
+      "ac_rate": 71.0,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/validate-stack-sequences/"
+    },
+    {
+      "id": 973,
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1874514,
+      "total_submitted": 2692248,
+      "ac_rate": 69.63,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Divide and Conquer",
+        "Geometry",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Quickselect",
+        "K-D Tree"
+      ],
+      "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
+    },
+    {
+      "id": 974,
+      "title": "Subarray Sums Divisible by K",
+      "slug": "subarray-sums-divisible-by-k",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 577173,
+      "total_submitted": 1011879,
+      "ac_rate": 57.04,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+    },
+    {
+      "id": 977,
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2956044,
+      "total_submitted": 3975559,
+      "ac_rate": 74.36,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/squares-of-a-sorted-array/"
+    },
+    {
+      "id": 1005,
+      "title": "Maximize Sum Of Array After K Negations",
+      "slug": "maximize-sum-of-array-after-k-negations",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 158723,
+      "total_submitted": 290246,
+      "ac_rate": 54.69,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/"
+    },
+    {
+      "id": 1008,
+      "title": "Construct Binary Search Tree from Preorder Traversal",
+      "slug": "construct-binary-search-tree-from-preorder-traversal",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 611496,
+      "total_submitted": 721456,
+      "ac_rate": 84.76,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Stack",
+        "Tree",
+        "Binary Search Tree",
+        "Monotonic Stack",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/"
+    },
+    {
+      "id": 1009,
+      "title": "Complement of Base 10 Integer",
+      "slug": "complement-of-base-10-integer",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 467786,
+      "total_submitted": 737588,
+      "ac_rate": 63.42,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/complement-of-base-10-integer/"
+    },
+    {
+      "id": 1021,
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 907623,
+      "total_submitted": 1026229,
+      "ac_rate": 88.44,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/remove-outermost-parentheses/"
+    },
+    {
+      "id": 1046,
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1062505,
+      "total_submitted": 1587776,
+      "ac_rate": 66.92,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/last-stone-weight/"
+    },
+    {
+      "id": 1047,
+      "title": "Remove All Adjacent Duplicates In String",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1008835,
+      "total_submitted": 1352940,
+      "ac_rate": 74.57,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Stack"
+      ],
+      "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/"
+    },
+    {
+      "id": 1074,
+      "title": "Number of Submatrices That Sum to Target",
+      "slug": "number-of-submatrices-that-sum-to-target",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 179434,
+      "total_submitted": 239947,
+      "ac_rate": 74.78,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/"
+    },
+    {
+      "id": 1137,
+      "title": "N-th Tribonacci Number",
+      "slug": "n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1185523,
+      "total_submitted": 1880458,
+      "ac_rate": 63.04,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "url": "https://leetcode.com/problems/n-th-tribonacci-number/"
+    },
+    {
+      "id": 1189,
+      "title": "Maximum Number of Balloons",
+      "slug": "maximum-number-of-balloons",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 525864,
+      "total_submitted": 815774,
+      "ac_rate": 64.46,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/maximum-number-of-balloons/"
+    },
+    {
+      "id": 1207,
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1076378,
+      "total_submitted": 1362002,
+      "ac_rate": 79.03,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "url": "https://leetcode.com/problems/unique-number-of-occurrences/"
+    },
+    {
+      "id": 1248,
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 588753,
+      "total_submitted": 774980,
+      "ac_rate": 75.97,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/"
+    },
+    {
+      "id": 1281,
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 761639,
+      "total_submitted": 879134,
+      "ac_rate": 86.64,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/"
+    },
+    {
+      "id": 1328,
+      "title": "Break a Palindrome",
+      "slug": "break-a-palindrome",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 207570,
+      "total_submitted": 401656,
+      "ac_rate": 51.68,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/break-a-palindrome/"
+    },
+    {
+      "id": 1342,
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1019826,
+      "total_submitted": 1186508,
+      "ac_rate": 85.95,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/"
+    },
+    {
+      "id": 1344,
+      "title": "Angle Between Hands of a Clock",
+      "slug": "angle-between-hands-of-a-clock",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 285829,
+      "total_submitted": 408686,
+      "ac_rate": 69.94,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock/"
+    },
+    {
+      "id": 1358,
+      "title": "Number of Substrings Containing All Three Characters",
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 650762,
+      "total_submitted": 873638,
+      "ac_rate": 74.49,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/"
+    },
+    {
+      "id": 1382,
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 425137,
+      "total_submitted": 492699,
+      "ac_rate": 86.29,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Divide and Conquer",
+        "Greedy",
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/balance-a-binary-search-tree/"
+    },
+    {
+      "id": 1394,
+      "title": "Find Lucky Integer in an Array",
+      "slug": "find-lucky-integer-in-an-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 370275,
+      "total_submitted": 489104,
+      "ac_rate": 75.7,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/find-lucky-integer-in-an-array/"
+    },
+    {
+      "id": 1408,
+      "title": "String Matching in an Array",
+      "slug": "string-matching-in-an-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 309802,
+      "total_submitted": 443227,
+      "ac_rate": 69.9,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String",
+        "String Matching"
+      ],
+      "url": "https://leetcode.com/problems/string-matching-in-an-array/"
+    },
+    {
+      "id": 1423,
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 626495,
+      "total_submitted": 1066754,
+      "ac_rate": 58.73,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/"
+    },
+    {
+      "id": 1448,
+      "title": "Count Good Nodes in Binary Tree",
+      "slug": "count-good-nodes-in-binary-tree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 978881,
+      "total_submitted": 1321345,
+      "ac_rate": 74.08,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/"
+    },
+    {
+      "id": 1464,
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 725913,
+      "total_submitted": 854304,
+      "ac_rate": 84.97,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/"
+    },
+    {
+      "id": 1470,
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1306434,
+      "total_submitted": 1475025,
+      "ac_rate": 88.57,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/shuffle-the-array/"
+    },
+    {
+      "id": 1480,
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 2720095,
+      "total_submitted": 3120744,
+      "ac_rate": 87.16,
+      "has_solution": true,
+      "has_video_solution": true,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/running-sum-of-1d-array/"
+    },
+    {
+      "id": 1528,
+      "title": "Shuffle String",
+      "slug": "shuffle-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 533046,
+      "total_submitted": 622935,
+      "ac_rate": 85.57,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/shuffle-string/"
+    },
+    {
+      "id": 1541,
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 192142,
+      "total_submitted": 309861,
+      "ac_rate": 62.01,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Stack",
+        "Greedy",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/"
+    },
+    {
+      "id": 1559,
+      "title": "Detect Cycles in 2D Grid",
+      "slug": "detect-cycles-in-2d-grid",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 152986,
+      "total_submitted": 240052,
+      "ac_rate": 63.73,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/detect-cycles-in-2d-grid/"
+    },
+    {
+      "id": 1569,
+      "title": "Number of Ways to Reorder Array to Get Same BST",
+      "slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 126986,
+      "total_submitted": 191994,
+      "ac_rate": 66.14,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Divide and Conquer",
+        "Dynamic Programming",
+        "Tree",
+        "Union-Find",
+        "Binary Search Tree",
+        "Memoization",
+        "Combinatorics",
+        "Binary Tree",
+        "Fermat's Little Theorem"
+      ],
+      "url": "https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/"
+    },
+    {
+      "id": 1572,
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 607251,
+      "total_submitted": 716212,
+      "ac_rate": 84.79,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/matrix-diagonal-sum/"
+    },
+    {
+      "id": 1614,
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "slug": "maximum-nesting-depth-of-the-parentheses",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 763809,
+      "total_submitted": 886422,
+      "ac_rate": 86.17,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/"
+    },
+    {
+      "id": 1652,
+      "title": "Defuse the Bomb",
+      "slug": "defuse-the-bomb",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 253295,
+      "total_submitted": 318325,
+      "ac_rate": 79.57,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sliding Window"
+      ],
+      "url": "https://leetcode.com/problems/defuse-the-bomb/"
+    },
+    {
+      "id": 1662,
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 656874,
+      "total_submitted": 760892,
+      "ac_rate": 86.33,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/"
+    },
+    {
+      "id": 1674,
+      "title": "Minimum Moves to Make Array Complementary",
+      "slug": "minimum-moves-to-make-array-complementary",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 79555,
+      "total_submitted": 122691,
+      "ac_rate": 64.84,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/minimum-moves-to-make-array-complementary/"
+    },
+    {
+      "id": 1704,
+      "title": "Determine if String Halves Are Alike",
+      "slug": "determine-if-string-halves-are-alike",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 422916,
+      "total_submitted": 535736,
+      "ac_rate": 78.94,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/determine-if-string-halves-are-alike/"
+    },
+    {
+      "id": 1732,
+      "title": "Find the Highest Altitude",
+      "slug": "find-the-highest-altitude",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 976644,
+      "total_submitted": 1153813,
+      "ac_rate": 84.64,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/find-the-highest-altitude/"
+    },
+    {
+      "id": 1752,
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1112612,
+      "total_submitted": 1921686,
+      "ac_rate": 57.9,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/"
+    },
+    {
+      "id": 1832,
+      "title": "Check if the Sentence Is Pangram",
+      "slug": "check-if-the-sentence-is-pangram",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 619563,
+      "total_submitted": 733730,
+      "ac_rate": 84.44,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/"
+    },
+    {
+      "id": 1833,
+      "title": "Maximum Ice Cream Bars",
+      "slug": "maximum-ice-cream-bars",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 351866,
+      "total_submitted": 455171,
+      "ac_rate": 77.3,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Counting Sort"
+      ],
+      "url": "https://leetcode.com/problems/maximum-ice-cream-bars/"
+    },
+    {
+      "id": 1840,
+      "title": "Maximum Building Height",
+      "slug": "maximum-building-height",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 87086,
+      "total_submitted": 130046,
+      "ac_rate": 66.97,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/maximum-building-height/"
+    },
+    {
+      "id": 1844,
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 224758,
+      "total_submitted": 256803,
+      "ac_rate": 87.52,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/replace-all-digits-with-characters/"
+    },
+    {
+      "id": 1846,
+      "title": "Maximum Element After Decreasing and Rearranging",
+      "slug": "maximum-element-after-decreasing-and-rearranging",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 230172,
+      "total_submitted": 332709,
+      "ac_rate": 69.18,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/"
+    },
+    {
+      "id": 1848,
+      "title": "Minimum Distance to the Target Element",
+      "slug": "minimum-distance-to-the-target-element",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 187184,
+      "total_submitted": 291273,
+      "ac_rate": 64.26,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/minimum-distance-to-the-target-element/"
+    },
+    {
+      "id": 1855,
+      "title": "Maximum Distance Between a Pair of Values",
+      "slug": "maximum-distance-between-a-pair-of-values",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 173154,
+      "total_submitted": 283252,
+      "ac_rate": 61.13,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "url": "https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/"
+    },
+    {
+      "id": 1861,
+      "title": "Rotating the Box",
+      "slug": "rotating-the-box",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 277288,
+      "total_submitted": 336435,
+      "ac_rate": 82.42,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/rotating-the-box/"
+    },
+    {
+      "id": 1877,
+      "title": "Minimize Maximum Pair Sum in Array",
+      "slug": "minimize-maximum-pair-sum-in-array",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 352082,
+      "total_submitted": 422972,
+      "ac_rate": 83.24,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/"
+    },
+    {
+      "id": 1886,
+      "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+      "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 202449,
+      "total_submitted": 294982,
+      "ac_rate": 68.63,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/"
+    },
+    {
+      "id": 1903,
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 669304,
+      "total_submitted": 979646,
+      "ac_rate": 68.32,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "String",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/largest-odd-number-in-string/"
+    },
+    {
+      "id": 1913,
+      "title": "Maximum Product Difference Between Two Pairs",
+      "slug": "maximum-product-difference-between-two-pairs",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 317499,
+      "total_submitted": 382027,
+      "ac_rate": 83.11,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "url": "https://leetcode.com/problems/maximum-product-difference-between-two-pairs/"
+    },
+    {
+      "id": 1914,
+      "title": "Cyclically Rotating a Grid",
+      "slug": "cyclically-rotating-a-grid",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 88320,
+      "total_submitted": 119266,
+      "ac_rate": 74.05,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/cyclically-rotating-a-grid/"
+    },
+    {
+      "id": 1961,
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 184682,
+      "total_submitted": 300531,
+      "ac_rate": 61.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/"
+    },
+    {
+      "id": 1980,
+      "title": "Find Unique Binary String",
+      "slug": "find-unique-binary-string",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 424377,
+      "total_submitted": 522537,
+      "ac_rate": 81.21,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Backtracking"
+      ],
+      "url": "https://leetcode.com/problems/find-unique-binary-string/"
+    },
+    {
+      "id": 1991,
+      "title": "Find the Middle Index in Array",
+      "slug": "find-the-middle-index-in-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 204790,
+      "total_submitted": 288101,
+      "ac_rate": 71.08,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/find-the-middle-index-in-array/"
+    },
+    {
+      "id": 2033,
+      "title": "Minimum Operations to Make a Uni-Value Grid",
+      "slug": "minimum-operations-to-make-a-uni-value-grid",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 227882,
+      "total_submitted": 321829,
+      "ac_rate": 70.81,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Sorting",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/"
+    },
+    {
+      "id": 2078,
+      "title": "Two Furthest Houses With Different Colors",
+      "slug": "two-furthest-houses-with-different-colors",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 233785,
+      "total_submitted": 326651,
+      "ac_rate": 71.57,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/two-furthest-houses-with-different-colors/"
+    },
+    {
+      "id": 2089,
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 448697,
+      "total_submitted": 544592,
+      "ac_rate": 82.39,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/find-target-indices-after-sorting-array/"
+    },
+    {
+      "id": 2095,
+      "title": "Delete the Middle Node of a Linked List",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1221999,
+      "total_submitted": 2006262,
+      "ac_rate": 60.91,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/"
+    },
+    {
+      "id": 2104,
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 352530,
+      "total_submitted": 538283,
+      "ac_rate": 65.49,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
+    },
+    {
+      "id": 2124,
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 240540,
+      "total_submitted": 306605,
+      "ac_rate": 78.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/"
+    },
+    {
+      "id": 2126,
+      "title": "Destroying Asteroids",
+      "slug": "destroying-asteroids",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 190664,
+      "total_submitted": 318395,
+      "ac_rate": 59.88,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/destroying-asteroids/"
+    },
+    {
+      "id": 2130,
+      "title": "Maximum Twin Sum of a Linked List",
+      "slug": "maximum-twin-sum-of-a-linked-list",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 669617,
+      "total_submitted": 804097,
+      "ac_rate": 83.28,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack"
+      ],
+      "url": "https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/"
+    },
+    {
+      "id": 2139,
+      "title": "Minimum Moves to Reach Target Score",
+      "slug": "minimum-moves-to-reach-target-score",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 66918,
+      "total_submitted": 126733,
+      "ac_rate": 52.8,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/minimum-moves-to-reach-target-score/"
+    },
+    {
+      "id": 2140,
+      "title": "Solving Questions With Brainpower",
+      "slug": "solving-questions-with-brainpower",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 270253,
+      "total_submitted": 449124,
+      "ac_rate": 60.17,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/solving-questions-with-brainpower/"
+    },
+    {
+      "id": 2144,
+      "title": "Minimum Cost of Buying Candies With Discount",
+      "slug": "minimum-cost-of-buying-candies-with-discount",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 237993,
+      "total_submitted": 332177,
+      "ac_rate": 71.65,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/"
+    },
+    {
+      "id": 2161,
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 479999,
+      "total_submitted": 529041,
+      "ac_rate": 90.73,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/partition-array-according-to-given-pivot/"
+    },
+    {
+      "id": 2196,
+      "title": "Create Binary Tree From Descriptions",
+      "slug": "create-binary-tree-from-descriptions",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 276803,
+      "total_submitted": 329963,
+      "ac_rate": 83.89,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Tree",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/create-binary-tree-from-descriptions/"
+    },
+    {
+      "id": 2235,
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 1038881,
+      "total_submitted": 1181748,
+      "ac_rate": 87.91,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/add-two-integers/"
+    },
+    {
+      "id": 2243,
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 155460,
+      "total_submitted": 199927,
+      "ac_rate": 77.76,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/"
+    },
+    {
+      "id": 2262,
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 111963,
+      "total_submitted": 163704,
+      "ac_rate": 68.39,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/total-appeal-of-a-string/"
+    },
+    {
+      "id": 2265,
+      "title": "Count Nodes Equal to Average of Subtree",
+      "slug": "count-nodes-equal-to-average-of-subtree",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 328142,
+      "total_submitted": 370060,
+      "ac_rate": 88.67,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "url": "https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/"
+    },
+    {
+      "id": 2287,
+      "title": "Rearrange Characters to Make Target String",
+      "slug": "rearrange-characters-to-make-target-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 67754,
+      "total_submitted": 106723,
+      "ac_rate": 63.49,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/rearrange-characters-to-make-target-string/"
+    },
+    {
+      "id": 2333,
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 106250,
+      "total_submitted": 249224,
+      "ac_rate": 42.63,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/minimum-sum-of-squared-difference/"
+    },
+    {
+      "id": 2452,
+      "title": "Words Within Two Edits of Dictionary",
+      "slug": "words-within-two-edits-of-dictionary",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 128338,
+      "total_submitted": 175442,
+      "ac_rate": 73.15,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "url": "https://leetcode.com/problems/words-within-two-edits-of-dictionary/"
+    },
+    {
+      "id": 2515,
+      "title": "Shortest Distance to Target String in a Circular Array",
+      "slug": "shortest-distance-to-target-string-in-a-circular-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 144617,
+      "total_submitted": 223015,
+      "ac_rate": 64.85,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/"
+    },
+    {
+      "id": 2553,
+      "title": "Separate the Digits in an Array",
+      "slug": "separate-the-digits-in-an-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 250734,
+      "total_submitted": 292463,
+      "ac_rate": 85.73,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/separate-the-digits-in-an-array/"
+    },
+    {
+      "id": 2554,
+      "title": "Maximum Number of Integers to Choose From a Range I",
+      "slug": "maximum-number-of-integers-to-choose-from-a-range-i",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 175468,
+      "total_submitted": 257706,
+      "ac_rate": 68.09,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Binary Search",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/"
+    },
+    {
+      "id": 2558,
+      "title": "Take Gifts From the Richest Pile",
+      "slug": "take-gifts-from-the-richest-pile",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 213403,
+      "total_submitted": 282856,
+      "ac_rate": 75.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/"
+    },
+    {
+      "id": 2574,
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 406197,
+      "total_submitted": 452432,
+      "ac_rate": 89.78,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/left-and-right-sum-differences/"
+    },
+    {
+      "id": 2706,
+      "title": "Buy Two Chocolates",
+      "slug": "buy-two-chocolates",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 241634,
+      "total_submitted": 356825,
+      "ac_rate": 67.72,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/buy-two-chocolates/"
+    },
+    {
+      "id": 2716,
+      "title": "Minimize String Length",
+      "slug": "minimize-string-length",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 90605,
+      "total_submitted": 117493,
+      "ac_rate": 77.12,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/minimize-string-length/"
+    },
+    {
+      "id": 2751,
+      "title": "Robot Collisions",
+      "slug": "robot-collisions",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 196985,
+      "total_submitted": 321824,
+      "ac_rate": 61.21,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Stack",
+        "Sorting",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/robot-collisions/"
+    },
+    {
+      "id": 2770,
+      "title": "Maximum Number of Jumps to Reach the Last Index",
+      "slug": "maximum-number-of-jumps-to-reach-the-last-index",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 116499,
+      "total_submitted": 228936,
+      "ac_rate": 50.89,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/"
+    },
+    {
+      "id": 2778,
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 251685,
+      "total_submitted": 289206,
+      "ac_rate": 87.03,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Enumeration"
+      ],
+      "url": "https://leetcode.com/problems/sum-of-squares-of-special-elements/"
+    },
+    {
+      "id": 2833,
+      "title": "Furthest Point From Origin",
+      "slug": "furthest-point-from-origin",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 183696,
+      "total_submitted": 238667,
+      "ac_rate": 76.97,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/furthest-point-from-origin/"
+    },
+    {
+      "id": 2839,
+      "title": "Check if Strings Can be Made Equal With Operations I",
+      "slug": "check-if-strings-can-be-made-equal-with-operations-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 156033,
+      "total_submitted": 253138,
+      "ac_rate": 61.64,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-i/"
+    },
+    {
+      "id": 2840,
+      "title": "Check if Strings Can be Made Equal With Operations II",
+      "slug": "check-if-strings-can-be-made-equal-with-operations-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 145613,
+      "total_submitted": 196842,
+      "ac_rate": 73.97,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/"
+    },
+    {
+      "id": 2913,
+      "title": "Subarrays Distinct Element Sum of Squares I",
+      "slug": "subarrays-distinct-element-sum-of-squares-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 172673,
+      "total_submitted": 196198,
+      "ac_rate": 88.01,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Binary Indexed Tree",
+        "Segment Tree"
+      ],
+      "url": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/"
+    },
+    {
+      "id": 3070,
+      "title": "Count Submatrices with Top-Left Element and Sum Less Than k",
+      "slug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 126410,
+      "total_submitted": 169172,
+      "ac_rate": 74.72,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k/"
+    },
+    {
+      "id": 3093,
+      "title": "Longest Common Suffix Queries",
+      "slug": "longest-common-suffix-queries",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 83377,
+      "total_submitted": 159021,
+      "ac_rate": 52.43,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "url": "https://leetcode.com/problems/longest-common-suffix-queries/"
+    },
+    {
+      "id": 3212,
+      "title": "Count Submatrices With Equal Frequency of X and Y",
+      "slug": "count-submatrices-with-equal-frequency-of-x-and-y",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 110363,
+      "total_submitted": 158808,
+      "ac_rate": 69.49,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/"
+    },
+    {
+      "id": 3300,
+      "title": "Minimum Element After Replacement With Digit Sum",
+      "slug": "minimum-element-after-replacement-with-digit-sum",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 224734,
+      "total_submitted": 251650,
+      "ac_rate": 89.3,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/"
+    },
+    {
+      "id": 3360,
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 137840,
+      "total_submitted": 246091,
+      "ac_rate": 56.01,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/stone-removal-game/"
+    },
+    {
+      "id": 3379,
+      "title": "Transformed Array",
+      "slug": "transformed-array",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 181422,
+      "total_submitted": 257320,
+      "ac_rate": 70.5,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/transformed-array/"
+    },
+    {
+      "id": 3414,
+      "title": "Maximum Score of Non-overlapping Intervals",
+      "slug": "maximum-score-of-non-overlapping-intervals",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 73174,
+      "total_submitted": 111606,
+      "ac_rate": 65.56,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/"
+    },
+    {
+      "id": 3418,
+      "title": "Maximum Amount of Money Robot Can Earn",
+      "slug": "maximum-amount-of-money-robot-can-earn",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 108198,
+      "total_submitted": 225766,
+      "ac_rate": 47.92,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/"
+    },
+    {
+      "id": 3474,
+      "title": "Lexicographically Smallest Generated String",
+      "slug": "lexicographically-smallest-generated-string",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 66830,
+      "total_submitted": 124860,
+      "ac_rate": 53.52,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Greedy",
+        "String Matching"
+      ],
+      "url": "https://leetcode.com/problems/lexicographically-smallest-generated-string/"
+    },
+    {
+      "id": 3483,
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 186980,
+      "total_submitted": 233572,
+      "ac_rate": 80.05,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Recursion",
+        "Enumeration"
+      ],
+      "url": "https://leetcode.com/problems/unique-3-digit-even-numbers/"
+    },
+    {
+      "id": 3498,
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 229417,
+      "total_submitted": 249828,
+      "ac_rate": 91.83,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/reverse-degree-of-a-string/"
+    },
+    {
+      "id": 3530,
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 58846,
+      "total_submitted": 90796,
+      "ac_rate": 64.81,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Graph Theory",
+        "Topological Sort",
+        "Bitmask"
+      ],
+      "url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/"
+    },
+    {
+      "id": 3545,
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 141653,
+      "total_submitted": 175498,
+      "ac_rate": 80.71,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/"
+    },
+    {
+      "id": 3550,
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "slug": "smallest-index-with-digit-sum-equal-to-index",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 210229,
+      "total_submitted": 248527,
+      "ac_rate": 84.59,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/"
+    },
+    {
+      "id": 3551,
+      "title": "Minimum Swaps to Sort by Digit Sum",
+      "slug": "minimum-swaps-to-sort-by-digit-sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 112853,
+      "total_submitted": 167849,
+      "ac_rate": 67.23,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/"
+    },
+    {
+      "id": 3558,
+      "title": "Number of Ways to Assign Edge Weights I",
+      "slug": "number-of-ways-to-assign-edge-weights-i",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 101679,
+      "total_submitted": 159822,
+      "ac_rate": 63.62,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Tree",
+        "Depth-First Search"
+      ],
+      "url": "https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/"
+    },
+    {
+      "id": 3559,
+      "title": "Number of Ways to Assign Edge Weights II",
+      "slug": "number-of-ways-to-assign-edge-weights-ii",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 71046,
+      "total_submitted": 99013,
+      "ac_rate": 71.75,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Tree",
+        "Depth-First Search"
+      ],
+      "url": "https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii/"
+    },
+    {
+      "id": 3567,
+      "title": "Minimum Absolute Difference in Sliding Submatrix",
+      "slug": "minimum-absolute-difference-in-sliding-submatrix",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 97451,
+      "total_submitted": 124483,
+      "ac_rate": 78.28,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Sorting",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/"
+    },
+    {
+      "id": 3612,
+      "title": "Process String with Special Operations I",
+      "slug": "process-string-with-special-operations-i",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 196265,
+      "total_submitted": 275259,
+      "ac_rate": 71.3,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/process-string-with-special-operations-i/"
+    },
+    {
+      "id": 3614,
+      "title": "Process String with Special Operations II",
+      "slug": "process-string-with-special-operations-ii",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 96410,
+      "total_submitted": 242105,
+      "ac_rate": 39.82,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/process-string-with-special-operations-ii/"
+    },
+    {
+      "id": 3629,
+      "title": "Minimum Jumps to Reach End via Prime Teleportation",
+      "slug": "minimum-jumps-to-reach-end-via-prime-teleportation",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 93315,
+      "total_submitted": 211271,
+      "ac_rate": 44.17,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Breadth-First Search",
+        "Number Theory"
+      ],
+      "url": "https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/"
+    },
+    {
+      "id": 3633,
+      "title": "Earliest Finish Time for Land and Water Rides I",
+      "slug": "earliest-finish-time-for-land-and-water-rides-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 155823,
+      "total_submitted": 214330,
+      "ac_rate": 72.7,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/"
+    },
+    {
+      "id": 3635,
+      "title": "Earliest Finish Time for Land and Water Rides II",
+      "slug": "earliest-finish-time-for-land-and-water-rides-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 112737,
+      "total_submitted": 175688,
+      "ac_rate": 64.17,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/"
+    },
+    {
+      "id": 3637,
+      "title": "Trionic Array I",
+      "slug": "trionic-array-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 202316,
+      "total_submitted": 409144,
+      "ac_rate": 49.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/trionic-array-i/"
+    },
+    {
+      "id": 3643,
+      "title": "Flip Square Submatrix Vertically",
+      "slug": "flip-square-submatrix-vertically",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 161521,
+      "total_submitted": 204034,
+      "ac_rate": 79.16,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Two Pointers",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/flip-square-submatrix-vertically/"
+    },
+    {
+      "id": 3653,
+      "title": "XOR After Range Multiplication Queries I",
+      "slug": "xor-after-range-multiplication-queries-i",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 138209,
+      "total_submitted": 189590,
+      "ac_rate": 72.9,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Divide and Conquer",
+        "Simulation",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/xor-after-range-multiplication-queries-i/"
+    },
+    {
+      "id": 3660,
+      "title": "Jump Game IX",
+      "slug": "jump-game-ix",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 88304,
+      "total_submitted": 190646,
+      "ac_rate": 46.32,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/jump-game-ix/"
+    },
+    {
+      "id": 3689,
+      "title": "Maximum Total Subarray Value I",
+      "slug": "maximum-total-subarray-value-i",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 184989,
+      "total_submitted": 257558,
+      "ac_rate": 71.82,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy"
+      ],
+      "url": "https://leetcode.com/problems/maximum-total-subarray-value-i/"
+    },
+    {
+      "id": 3691,
+      "title": "Maximum Total Subarray Value II",
+      "slug": "maximum-total-subarray-value-ii",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 76331,
+      "total_submitted": 182844,
+      "ac_rate": 41.75,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Segment Tree",
+        "Heap (Priority Queue)"
+      ],
+      "url": "https://leetcode.com/problems/maximum-total-subarray-value-ii/"
+    },
+    {
+      "id": 3693,
+      "title": "Climbing Stairs II",
+      "slug": "climbing-stairs-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 125222,
+      "total_submitted": 167288,
+      "ac_rate": 74.85,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/climbing-stairs-ii/"
+    },
+    {
+      "id": 3727,
+      "title": "Maximum Alternating Sum of Squares",
+      "slug": "maximum-alternating-sum-of-squares",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 165345,
+      "total_submitted": 217814,
+      "ac_rate": 75.91,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/maximum-alternating-sum-of-squares/"
+    },
+    {
+      "id": 3740,
+      "title": "Minimum Distance Between Three Equal Elements I",
+      "slug": "minimum-distance-between-three-equal-elements-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 152287,
+      "total_submitted": 208445,
+      "ac_rate": 73.06,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "url": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/"
+    },
+    {
+      "id": 3741,
+      "title": "Minimum Distance Between Three Equal Elements II",
+      "slug": "minimum-distance-between-three-equal-elements-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 134835,
+      "total_submitted": 181679,
+      "ac_rate": 74.22,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "url": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/"
+    },
+    {
+      "id": 3742,
+      "title": "Maximum Path Score in a Grid",
+      "slug": "maximum-path-score-in-a-grid",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 88322,
+      "total_submitted": 165249,
+      "ac_rate": 53.45,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "url": "https://leetcode.com/problems/maximum-path-score-in-a-grid/"
+    },
+    {
+      "id": 3751,
+      "title": "Total Waviness of Numbers in Range I",
+      "slug": "total-waviness-of-numbers-in-range-i",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 153072,
+      "total_submitted": 176206,
+      "ac_rate": 86.87,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming",
+        "Enumeration"
+      ],
+      "url": "https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/"
+    },
+    {
+      "id": 3753,
+      "title": "Total Waviness of Numbers in Range II",
+      "slug": "total-waviness-of-numbers-in-range-ii",
+      "difficulty": "Hard",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 69782,
+      "total_submitted": 124119,
+      "ac_rate": 56.22,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "Dynamic Programming"
+      ],
+      "url": "https://leetcode.com/problems/total-waviness-of-numbers-in-range-ii/"
+    },
+    {
+      "id": 3783,
+      "title": "Mirror Distance of an Integer",
+      "slug": "mirror-distance-of-an-integer",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 198860,
+      "total_submitted": 218478,
+      "ac_rate": 91.02,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/mirror-distance-of-an-integer/"
+    },
+    {
+      "id": 3823,
+      "title": "Reverse Letters Then Special Characters in a String",
+      "slug": "reverse-letters-then-special-characters-in-a-string",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 62921,
+      "total_submitted": 76999,
+      "ac_rate": 81.72,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/reverse-letters-then-special-characters-in-a-string/"
+    },
+    {
+      "id": 3838,
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 182768,
+      "total_submitted": 202482,
+      "ac_rate": 90.26,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/weighted-word-mapping/"
+    },
+    {
+      "id": 3842,
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 170817,
+      "total_submitted": 217566,
+      "ac_rate": 78.51,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/toggle-light-bulbs/"
+    },
+    {
+      "id": 3870,
+      "title": "Count Commas in Range",
+      "slug": "count-commas-in-range",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 251520,
+      "total_submitted": 321821,
+      "ac_rate": 78.16,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/count-commas-in-range/"
+    },
+    {
+      "id": 3871,
+      "title": "Count Commas in Range II",
+      "slug": "count-commas-in-range-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 184290,
+      "total_submitted": 373949,
+      "ac_rate": 49.28,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/count-commas-in-range-ii/"
+    },
+    {
+      "id": 3875,
+      "title": "Construct Uniform Parity Array I",
+      "slug": "construct-uniform-parity-array-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 237025,
+      "total_submitted": 276287,
+      "ac_rate": 85.79,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/construct-uniform-parity-array-i/"
+    },
+    {
+      "id": 3876,
+      "title": "Construct Uniform Parity Array II",
+      "slug": "construct-uniform-parity-array-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 176239,
+      "total_submitted": 265446,
+      "ac_rate": 66.39,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/construct-uniform-parity-array-ii/"
+    },
+    {
+      "id": 3884,
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 173380,
+      "total_submitted": 200196,
+      "ac_rate": 86.61,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/"
+    },
+    {
+      "id": 3894,
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 164049,
+      "total_submitted": 187110,
+      "ac_rate": 87.68,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Math",
+        "String",
+        "Simulation"
+      ],
+      "url": "https://leetcode.com/problems/traffic-signal-color/"
+    },
+    {
+      "id": 3903,
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 202488,
+      "total_submitted": 264093,
+      "ac_rate": 76.67,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/smallest-stable-index-i/"
+    },
+    {
+      "id": 3904,
+      "title": "Smallest Stable Index II",
+      "slug": "smallest-stable-index-ii",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 179047,
+      "total_submitted": 239329,
+      "ac_rate": 74.81,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/smallest-stable-index-ii/"
+    },
+    {
+      "id": 3942,
+      "title": "Minimum Operations to Sort a Permutation",
+      "slug": "minimum-operations-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 89658,
+      "total_submitted": 168837,
+      "ac_rate": 53.1,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array"
+      ],
+      "url": "https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/"
+    },
+    {
+      "id": 3950,
+      "title": "Exactly One Consecutive Set Bits Pair",
+      "slug": "exactly-one-consecutive-set-bits-pair",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 42066,
+      "total_submitted": 83148,
+      "ac_rate": 50.59,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Bit Manipulation"
+      ],
+      "url": "https://leetcode.com/problems/exactly-one-consecutive-set-bits-pair/"
+    },
+    {
+      "id": 3964,
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 101263,
+      "total_submitted": 196366,
+      "ac_rate": 51.57,
+      "has_solution": true,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
+    },
+    {
+      "id": 3979,
+      "title": "Maximum Valid Pair Sum",
+      "slug": "maximum-valid-pair-sum",
+      "difficulty": "Medium",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 42571,
+      "total_submitted": 87423,
+      "ac_rate": 48.7,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Enumeration"
+      ],
+      "url": "https://leetcode.com/problems/maximum-valid-pair-sum/"
+    },
+    {
+      "id": 4065,
+      "title": "Rearrange Array by Removing Distinct Values",
+      "slug": "rearrange-array-by-removing-distinct-values",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 46836,
+      "total_submitted": 62904,
+      "ac_rate": 74.46,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Simulation",
+        "Counting",
+        "Ordered Set"
+      ],
+      "url": "https://leetcode.com/problems/rearrange-array-by-removing-distinct-values/"
+    },
+    {
+      "id": 4070,
+      "title": "Minimum Rotations to Dial a Number I",
+      "slug": "minimum-rotations-to-dial-a-number-i",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 46687,
+      "total_submitted": 61778,
+      "ac_rate": 75.57,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [],
+      "url": "https://leetcode.com/problems/minimum-rotations-to-dial-a-number-i/"
+    },
+    {
+      "id": 4078,
+      "title": "Three Fibonacci Sum",
+      "slug": "three-fibonacci-sum",
+      "difficulty": "Easy",
+      "paid_only": false,
+      "status": "ac",
+      "total_acs": 45411,
+      "total_submitted": 71506,
+      "ac_rate": 63.51,
+      "has_solution": false,
+      "has_video_solution": false,
+      "topic_tags": [],
+      "url": "https://leetcode.com/problems/three-fibonacci-sum/"
+    }
+  ]
+}
